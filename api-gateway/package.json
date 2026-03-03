@@ -1,0 +1,22 @@
+{
+    "name": "api-gateway",
+    "version": "1.0.0",
+    "description": "NCR-Nexus API Gateway — REST + WebSocket bridge between microservices and frontend",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon src/index.js"
+    },
+    "dependencies": {
+        "dotenv": "^16.3.1",
+        "express": "^4.18.2",
+        "ioredis": "^5.3.2",
+        "joi": "^17.11.0",
+        "kafkajs": "^2.2.4",
+        "uuid": "^9.0.0",
+        "ws": "^8.14.2"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}

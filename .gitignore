@@ -1,0 +1,44 @@
+# Environment variables (API keys, credentials)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs.txt
+*.log
+npm-debug.log*
+
+# Node.js
+node_modules/
+dist/
+.next/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+*.pt
+
+# Docker
+.docker/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Misc
+ps.txt

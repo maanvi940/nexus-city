@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  simulation-engine/routes.rou.xml
+  ==================================
+  Stub route file — required by SUMO to start even before dynamic TraCI
+  vehicle injection begins. The simulation-engine's main.py injects real
+  vehicles via traci.vehicle.add() using AI-predicted OD demand.
+-->
+<routes>
+  <vType id="DEFAULT_VEHTYPE" accel="2.6" decel="4.5" sigma="0.5"
+         length="5" maxSpeed="33.33" color="1,0,0"/>
+</routes>
